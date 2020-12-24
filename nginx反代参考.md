@@ -9,7 +9,7 @@ server {
 
   location @render {
     set $render 0;
-    if ($http_user_agent ~* "googlebot|bingbot|Baiduspider|360Spider|Sogou web spider|Bytespider") {
+    if ($http_user_agent ~* "googlebot|bingbot|Baiduspider|360Spider|Sosospider|Bytespider") {
       set $render 1;
     }
 
