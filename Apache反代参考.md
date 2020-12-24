@@ -19,7 +19,7 @@ LoadModule rewrite_module libexec/apache2/mod_rewrite.so
     RewriteEngine On
 
     <IfModule mod_proxy_http.c>
-        RewriteCond %{HTTP_USER_AGENT} googlebot|bingbot|Baiduspider|360Spider|Sogou web spider|Bytespider [NC,OR]
+        RewriteCond %{HTTP_USER_AGENT} googlebot|bingbot|Baiduspider|360Spider|Sosospider|Bytespider [NC,OR]
         RewriteCond %{REQUEST_URI} ^(?!.*?(\.js|\.css|\.xml|\.less|\.png|\.jpg|\.jpeg|\.gif|\.pdf|\.doc|\.txt|\.ico|\.rss|\.zip|\.mp3|\.rar|\.exe|\.wmv|\.doc|\.avi|\.ppt|\.mpg|\.mpeg|\.tif|\.wav|\.mov|\.psd|\.ai|\.xls|\.mp4|\.m4a|\.swf|\.dat|\.dmg|\.iso|\.flv|\.m4v|\.torrent|\.ttf|\.woff|\.svg))
 
         RewriteRule ^(index\.html|index\.php)?(.*) http://127.0.0.1:3001/%{REQUEST_SCHEME}://%{HTTP_HOST}/$2 [P,END]
